@@ -17,6 +17,9 @@ validation tables for the manuscript
 - `scripts/compute_fields.py` — daily temperature fields 1991–2025 and
   per-year agroclimatic indices (SAT, GDD10, vegetation start/end, frost
   days, GTC) for every agricultural cell.
+- `scripts/compute_humidity.py` — downscaled warm-period (May–Sep) relative
+  humidity and vapour pressure deficit (VPD, Tetens/FAO-56) per cell and
+  year, from ERA5 2-m relative humidity at the 12 coarse nodes.
 - `scripts/ablation.py` — staged model validation (V0–V4) at the Agropark and
   UWKD stations, calibration of the offset b, per-year seasonal-sum errors.
 - `scripts/mc_uncertainty.py` — Monte Carlo error propagation of seasonal SAT
@@ -31,7 +34,7 @@ validation tables for the manuscript
   nodes, ERA5 12 nodes, 1991–2025 and 2026), station observation files and
   derived products (fields_1991_2025.npz, grid_static.npz, soil_ph.npz).
 - `results/` — ablation_results.json, mc_results.json, summary_results.json,
-  landsat_lst_contrast*.csv, lst_summary.json.
+  humidity_results.json, landsat_lst_contrast*.csv, lst_summary.json.
 
 ## Key derived numbers (1991–2020 norm / 2021–2025)
 
@@ -41,6 +44,10 @@ validation tables for the manuscript
 - Trend +117 °C·day/decade
 - Spatial SD 56.8 vs interannual SD 233.8 °C·day (ratio 0.24)
 - GTC norm 1.15; dry cell-years (GTC < 0.8) 13.4%
+- Warm-period RH norm 74.5% (SD 0.6); VPD norm 4.2 hPa; July VPD 7.5 hPa
+- RH trend −1.0 percentage points/decade; VPD trend +0.37 hPa/decade
+- corr(RH norm, SAT norm) = +0.41 — no spatial moisture deficit; the
+  moisture constraint enters through precipitation, not air humidity
 - Zones: stable warm 71.3 km²; transitional 770.0 km²; marginal 94.6 km²;
   erosion-risk slopes (≥ 3°) 20.5 km²
 - Validation (UWKD 2020–2025, May–Sep, n = 840): MAE 0.60 °C, bias +0.06 °C,
