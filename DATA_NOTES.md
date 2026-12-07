@@ -14,3 +14,9 @@
 - Reanalysis node CSVs (ERA5-Land 45 nodes and ERA5 12 nodes, 1991-2025 and
   2026) are regenerable with `data/download_nodes.sh` and
   `data/download_2026.sh` from the Open-Meteo archive API.
+- ERA5 2-m relative humidity node CSVs (12 nodes, 1991-2025, ~179 KB each)
+  are regenerable with `data/download_rh.sh` from the Open-Meteo archive
+  API; `scripts/compute_humidity.py` downscales them to the 250 m grid
+  (IDW-4) together with the temperature downscaling and derives the vapour
+  pressure deficit (Tetens / FAO-56). Summary statistics are in
+  `results/humidity_results.json`.
