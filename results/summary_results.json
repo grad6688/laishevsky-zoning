@@ -1,0 +1,28 @@
+{
+ "district_km2": 2088.4,
+ "agri_km2_wc": 956.4,
+ "sat_norm_mean": 2408.44873046875,
+ "sat_norm_p5": 2298.328369140625,
+ "sat_norm_p95": 2479.768798828125,
+ "sat_modern_mean": 2650.22021484375,
+ "gdd10_norm_mean": 1004.8513793945312,
+ "gdd10_modern_mean": 1186.533447265625,
+ "spatial_sd": 56.752769470214844,
+ "interannual_sd": 233.84066772460938,
+ "ratio_spatial_to_interannual": 0.24269846081733704,
+ "sat_trend_per_decade": 116.8812782437174,
+ "gtc_norm_mean": 1.1549468040466309,
+ "gtc_dry_year_share": 0.13408704744477845,
+ "corr_sat_gtc": -0.6356343553559247,
+ "corr_joint_slope": -0.28969977221338167,
+ "corr_sat_asp": 0.1746257841506329,
+ "p_heat_moist_mean": 0.40062519060689233,
+ "p_wheat_mean": 0.870019169607459,
+ "frost_prob_mean": 0.26232736461464734,
+ "zone_areas_km2": {
+  "1": 71.3,
+  "2": 770.0,
+  "3": 94.6,
+  "4": 20.5
+ }
+}

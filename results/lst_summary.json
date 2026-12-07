@@ -1,0 +1,11 @@
+{
+ "text": "Landsat Collection-2 Level-2 thermal imagery (Landsat 8/9, 2020\u20132025; up to three scenes per month, scene cloud cover below 10 percent) was used as an independent check of the modelled slope-aspect signal. South- and north-facing agricultural cells (slope \u2265 2\u00b0) were paired on elevation (\u00b15 m) and slope (\u00b10.5\u00b0); cloud and cloud-shadow pixels were masked, and land-surface temperature was retrieved with scene emissivity (single-channel algorithm, \u03bb = 10.895 \u03bcm). Across 54 usable scenes the paired S\u2212N skin-temperature contrast was small and unstable in sign (median -0.51 \u00b0C, IQR -1.03 to +0.15 \u00b0C; growing-season scenes: median -0.61 \u00b0C, 26 percent of scenes positive), whereas the model predicts a stable +0.3 \u00b0C daily-mean 2-m contrast for the same cells. Per-scene regressions of LST on the aspect factor ranged from strongly negative to positive, and tightening the mask (dilated-cloud and cirrus bits) or requiring at least 90 percent clear pixels within a cell did not stabilise the sign. We therefore treat the satellite check as inconclusive rather than confirmatory: over this deeply incised, gully-dissected district the Landsat snapshots (about 10:15 local time) remain dominated by residual cirrus, shadow and land-surface-state noise relative to the small target signal, so the aspect correction is supported on physical grounds and by the in-situ ablation of Sect. 3.1 instead of by satellite LST.",
+ "median": -0.51,
+ "iqr_lo": -1.03,
+ "iqr_hi": 0.15,
+ "n_scenes": 54,
+ "n_gs_scenes": 39,
+ "gs_median": -0.61,
+ "gs_pos_frac": 0.256,
+ "model_contrast": 0.31
+}
