@@ -72,14 +72,18 @@ arr = np.full(inb.shape, np.nan); arr[agri] = sat_n
 panel(arr, ax, 'RdYlGn_r', 2250, 2520, 'SAT norm 1991–2020, °C·day')
 fig.tight_layout(); fig.savefig(f'{OUT}/fig2_sat_norm.png', dpi=300); plt.close(fig)
 
-# ---------- Fig 3: GTC + frost probability ----------
+# ---------- Fig 3: GTC + frost probability + RH norm ----------
 gtc_n = np.nanmean(F['GTC'][:30], axis=0)
 fr = (F['FROST'][:30] > 0).mean(0)
-fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.5))
+H = np.load(f'{SCR}/humidity_fields.npz')
+rh_n = H['RH'][:30].mean(0)
+fig, axes = plt.subplots(1, 3, figsize=(15.5, 4.5))
 arr = np.full(inb.shape, np.nan); arr[agri] = gtc_n
 panel(arr, axes[0], 'BrBG', 0.4, 1.8, 'GTC norm (Selyaninov)')
 arr2 = np.full(inb.shape, np.nan); arr2[agri] = fr
 panel(arr2, axes[1], 'cividis', 0, 0.8, 'Late-spring frost probability')
+arr3 = np.full(inb.shape, np.nan); arr3[agri] = rh_n
+panel(arr3, axes[2], 'YlGnBu', 72.5, 77.5, 'RH norm May-Sep, %')
 fig.tight_layout(); fig.savefig(f'{OUT}/fig3_gtc_frost.png', dpi=300); plt.close(fig)
 
 # ---------- Fig 4: SAT time series ----------
